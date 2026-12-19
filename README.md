@@ -6,4 +6,4 @@ https://cmdcad.github.io//file.extension/
 
 https://cmdcad.github.io/index.html/
 
-https://cmdcad.github.io/confirm.txt/
+https://cmdcad.github.io/confirm.html/
